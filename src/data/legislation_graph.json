@@ -1,0 +1,15 @@
+{
+  "nodes": [
+    { "id": "act_aml", "label": "AML/CTF Act 2006", "type": "Act" },
+    { "id": "act_corp", "label": "Corporations Act 2001", "type": "Act" },
+    { "id": "s_aml_5", "label": "s 5 – Definitions (AML/CTF)", "type": "Section" },
+    { "id": "s_aml_6", "label": "s 6 – Meaning of reporting entity", "type": "Section" },
+    { "id": "s_corp_9", "label": "s 9 – Definitions (Corporations)", "type": "Section" }
+  ],
+  "edges": [
+    { "id": "e1", "source": "act_aml", "target": "s_aml_5", "type": "has_section" },
+    { "id": "e2", "source": "act_aml", "target": "s_aml_6", "type": "has_section" },
+    { "id": "e3", "source": "act_corp", "target": "s_corp_9", "type": "has_section" },
+    { "id": "e4", "source": "s_aml_6", "target": "s_corp_9", "type": "refers_to" }
+  ]
+}
